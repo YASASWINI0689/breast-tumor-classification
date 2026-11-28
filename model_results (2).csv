@@ -1,0 +1,4 @@
+Model,Accuracy,Malignant Precision,Malignant Recall,Malignant F1,CV Malignant Recall,CV Malignant F1
+Logistic Regression,0.9825,0.9762,0.9762,0.9762,0.9647,0.9703
+PCA + Logistic Regression,0.9737,0.9535,0.9762,0.9647,0.9647,0.9761
+LDA,0.9561,0.9744,0.9048,0.9383,0.9,0.9438
